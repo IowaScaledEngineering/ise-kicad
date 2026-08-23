@@ -1,0 +1,175 @@
+(footprint "Lightpipe_Dialight_515_1194"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "https://www.mentor-bauelemente.de/katalog/ll/MENTOR-LL.pdf")
+	(tags "spherical light pipe 4 way 3mm PLCC-2 PLCC-4")
+	(property "Reference" "REF**"
+		(at 0.127 6.223 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "a431686f-98dd-4a3a-b10e-aba70071bde9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Lightpipe_Dialight_515-1194"
+		(at 0.889 7.493 0)
+		(layer "F.Fab")
+		(uuid "bd6f5bd4-56c7-4f7a-96df-72c887c1a99a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "23286c69-6b07-43c3-8024-5a2e370daf96")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "843ae500-7a85-40af-b5b9-1b735c4c2a52")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -2.225 -3.645)
+		(end -2.225 3.645)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "58cd1ccd-4171-4b13-aab1-ee7362ebb2ed")
+	)
+	(fp_line
+		(start -2.225 -3.645)
+		(end -1.143 -3.645)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "cbb86ab7-bc42-42e2-918c-92a89efea7be")
+	)
+	(fp_line
+		(start -2.225 3.645)
+		(end -1.143 3.645)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "5a446d07-3f58-48ce-a69c-dfcab9320e35")
+	)
+	(fp_line
+		(start 1.1354 3.6576)
+		(end 2.2174 3.6576)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "c734d4b5-5bbb-44b5-8f2d-b031ab4b8a89")
+	)
+	(fp_line
+		(start 1.143 -3.645)
+		(end 2.225 -3.645)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "34fe6aba-fd83-4ba6-a5d5-afd606fe7976")
+	)
+	(fp_line
+		(start 2.225 -3.645)
+		(end 2.225 3.645)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "43140122-fc94-4113-9340-7a0d736b7c13")
+	)
+	(fp_line
+		(start -0.5 0)
+		(end 0.5 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3fefdc63-4731-4677-a59a-083c770a3ef1")
+	)
+	(fp_line
+		(start 0 -0.5)
+		(end 0 0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b61c6563-975f-46a0-917c-4f3591ad40b4")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 0.5 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "228b72d3-43c7-4a99-a019-1f76656491c4")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 -3.57)
+		(size 1.6 1.6)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(uuid "e356c714-00b8-4c25-801c-e4cc769fb10c")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 3.57)
+		(size 1.6 1.6)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(uuid "4c52725f-dbed-4ff2-a8c4-61b1478aaddd")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/OptoDevice.3dshapes/Lightpipe_Mentor_1276.1004.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
