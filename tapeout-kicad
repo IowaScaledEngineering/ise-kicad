@@ -1,7 +1,7 @@
 #!/bin/bash
 
-ABSPATH=$(/bin/readlink -f $0)
-BASEPATH=`/usr/bin/dirname $ABSPATH`
+ABSPATH=$(readlink -f "${BASH_SOURCE[0]}")
+BASEPATH=$(dirname "$ABSPATH")
 
 if [ $# -lt 2 ]
 then
@@ -65,7 +65,8 @@ echo
 echo
 
 echo "Running Kibot..."
-kibot -b $PCBFILE -c /home/ndholmes/data/projects/ise-kicad/kibot.yaml -e $SCHFILE
+KIBOT_CONFIG="${KIBOT_CONFIG:-$BASEPATH/kibot.yaml}"
+kibot -b "$PCBFILE" -c "$KIBOT_CONFIG" -e "$SCHFILE"
 
 echo "Moving Tapeout Files..."
 mkdir -p pg
